@@ -41,7 +41,7 @@ Install `mingw32-gcc`
 Build and Install from AUR:
 * [mingw32-libcsv](https://aur.archlinux.org/packages/mingw32-libcsv/)
 * [mingw32-xlslib](https://aur.archlinux.org/packages/mingw32-xlslib/)
-In the csv2xls source folder type:
+* In the csv2xls source folder type:
 
         ./bootstrap.sh
         bash mingwbuild.sh
