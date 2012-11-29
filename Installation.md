@@ -20,4 +20,11 @@ Unpack and in this folder do
         make
         make install
 Maybe you will have to set a different prefix in configure line.
+### Crosscompile a Windows binary on linux
+Mingw will have to be installed properly.
+In the folder type:
 
+    ./bootstrap.sh
+    bash mingwbuild.sh
+In this script its assumed that mingw is in path `/usr/i486-mingw32/` and we want to compile a staticaly linked binary.
+If needed, change the parameters in `mingwbuild.sh`.
