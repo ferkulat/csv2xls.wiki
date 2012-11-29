@@ -28,3 +28,22 @@ In the folder type:
     bash mingwbuild.sh
 In this script its assumed that mingw is in path `/usr/i486-mingw32/` and we want to compile a staticaly linked binary.
 If needed, change the parameters in `mingwbuild.sh`.
+
+### Arch linux
+#### Linux binary
+1. If you dont know how to build and install packages from AUR, read first the [Wiki](https://wiki.archlinux.org/index.php/AUR)
+2. Install [libcsv](https://aur.archlinux.org/packages/libcsv/) and [xlslib](https://aur.archlinux.org/packages/xlslib/)
+3. The csv2xls PKGBUILD is available on [AUR](https://aur.archlinux.org/packages.php?ID=64274) or [git](https://github.com/ferkulat/csv2xls/blob/package/arch_linux/csv2xls/PKGBUILD)
+
+#### Windows binary
+Install `mingw32-gcc`
+
+Build and Install from AUR:
+* [mingw32-libcsv](https://aur.archlinux.org/packages/mingw32-libcsv/)
+* [mingw32-xlslib](https://aur.archlinux.org/packages/mingw32-xlslib/)
+In the csv2xls source folder type:
+
+        ./bootstrap.sh
+        bash mingwbuild.sh
+
+`csv2xls.exe` will be in `src` of source folder.
