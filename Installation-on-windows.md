@@ -25,7 +25,7 @@ Open MSYS console and type
 
 
 ## Install csv2xls
-
+Download latest release from https://github.com/ferkulat/csv2xls/tags.
 We assume this folder is unzipped and its path is 'C:\csv2xls-0.0.0'.
 Open MSYS console and type
 
