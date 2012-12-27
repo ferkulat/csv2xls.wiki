@@ -1,5 +1,8 @@
-You need MinGW installed. Make sure you enable 'C++' and 'MSYS' during installation process.
-Not to forget: You will need to compile and install libcsv and xlslib before compiling csv2xls.
+Before you are able to compile csv2xls you need to
+
+1. Install MinGW,
+2. Install xlslib,
+3. Install libcsv.
 
 Then follow this example by changing the paths to your needs:
 
