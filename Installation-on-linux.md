@@ -1,5 +1,4 @@
-## In general
-
+This page shows how to install csv2xls without a package manager
 ### Download 
 csv2xls from [[Tags|https://github.com/ferkulat/csv2xls/tags]]
 
