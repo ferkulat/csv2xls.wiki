@@ -7,19 +7,15 @@ csv2xls from [[Tags|https://github.com/ferkulat/csv2xls/tags]]
 Before you can compile csv2xls, you need following packages installed:
 * xlslib: http://sourceforge.net/projects/xlslib/
 * libcsv: http://sourceforge.net/projects/libcsv/
-* autoconf
-* automake
 * make
 * gcc or clang
 
 ### Compile
 Unpack and in this folder do
  
-        ./bootstrap.sh
-        ./configure --prefix=/usr
+        ./configure
         make
         make install
-Maybe you will have to set a different prefix in configure line.
 ### Crosscompile a Windows binary on linux
 Mingw will have to be installed properly.
 In the folder type:
