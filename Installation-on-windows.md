@@ -4,7 +4,27 @@ Before you are able to compile csv2xls you need to
 2. Install xlslib,
 3. Install libcsv.
 
-Then follow this example by changing the paths to your needs:
+## Install xlslib
+Download latest release from http://sourceforge.net/projects/xlslib/.
+We assume the files are unzipped and its path is 'C:\xlslib-0.0.0'.
+Open MSYS console and type
+
+    cd  /C/xlslib-0.0.0
+    ./configure
+    make
+    make install
+## Install libcsv
+Download latest release from http://sourceforge.net/projects/libcsv/.
+We assume the files are unzipped and its path is 'C:\libcsv-0.0.0'.
+Open MSYS console and type
+
+    cd  /C/libcsv-0.0.0
+    ./configure
+    make
+    make install
+
+
+## Install csv2xls
 
 We assume this folder is unzipped and its path is 'C:\csv2xls-0.0.0'.
 Open MSYS console and type
