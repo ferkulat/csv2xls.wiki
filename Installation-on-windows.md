@@ -7,7 +7,7 @@ We assume this folder is unzipped and its path is 'C:\csv2xls-0.0.0'.
 Open MSYS console and type
 
     cd  /C/csv2xls-0.0.0
-  . /configure
+    ./configure
     make
     make install-strip
 
