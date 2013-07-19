@@ -4,3 +4,4 @@
 * **Installation**
     * [[Installation on Linux]]
     * [[Installation on Windows]]
+    * [[Installation on Windows with UTF-8 support]]
